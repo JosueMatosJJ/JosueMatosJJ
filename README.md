@@ -11,7 +11,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e trabalho na área admi
 
 ## Projetos
 
-- [jarvis-delivery-bot](https://github.com/JosueMatosJJ/jarvis-delivery-bot) — bot pessoal no Telegram que usa a IA do Google para interpretar mensagens de texto e áudio, registrar gastos, ganhos e metas em SQLite e acompanhar a troca de óleo da moto.
+- [jarvis-delivery-bot](https://github.com/JosueMatosJJ/jarvis-delivery-bot) — bot pessoal no Telegram que usa a IA do Google para interpretar mensagens de texto e áudio, registrar movimentações financeiras em SQLite e acompanhar a troca de óleo da moto.
 - [Python_exes](https://github.com/JosueMatosJJ/Python_exes) — exercícios de Python feitos durante meus estudos.
 
 ## Contato
